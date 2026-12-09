@@ -1,0 +1,343 @@
+
+/* Algemene instellingen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #929292;
+    color: #536f6c;
+}
+
+
+/* Navigatiebalk */
+.navbar {
+    height: 85px;
+    background-color: #f4f2f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    font-style: italic;
+    color: #708c89;
+    text-decoration: none;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #777;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navigation a:hover {
+    color: #85aaa5;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #111;
+}
+
+.user-icon {
+    font-size: 30px;
+}
+
+
+/* Hero gedeelte */
+.hero {
+    background-color: #d7e8e7;
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    padding: 40px 7%;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #537773;
+}
+
+.hero p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #789c97;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #597b76;
+}
+
+
+/* Product gedeelte */
+.products-section {
+    padding: 45px 5%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.section-header h2 {
+    margin-bottom: 8px;
+}
+
+.add-button {
+    background-color: #dcebea;
+    color: #536f6c;
+    padding: 12px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Productrij */
+.product-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    flex: 1;
+    padding: 5px;
+}
+
+.product-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* Productkaart */
+.product-card {
+    background-color: #f0eeee;
+    min-width: 180px;
+    width: 180px;
+    padding: 12px;
+    border-radius: 2px;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 110px;
+    background-color: #aedbdf;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 8px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.product-card p {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.condition {
+    display: inline-block;
+    background-color: #8caaa5;
+    color: white;
+    font-size: 10px;
+    padding: 5px 8px;
+    border-radius: 3px;
+}
+
+
+/* Verschillende voorbeeldkleuren */
+.image-one {
+    background-color: #aedbdf;
+}
+
+.image-two {
+    background-color: #d6c6b7;
+}
+
+.image-three {
+    background-color: #a9bdcf;
+}
+
+.image-four {
+    background-color: #a7a7a7;
+}
+
+.image-five {
+    background-color: #e3c2d0;
+}
+
+.image-six {
+    background-color: #b6c9b5;
+}
+
+.image-seven {
+    background-color: #d8c6a9;
+}
+
+.image-eight {
+    background-color: #999999;
+}
+
+.image-nine {
+    background-color: #8299a8;
+}
+
+
+/* Scroll pijltjes */
+.arrow {
+    border: none;
+    background-color: #f0eeee;
+    color: #111;
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.arrow:hover {
+    background-color: #d5e8e6;
+}
+
+
+/* Over ons */
+.about-section {
+    background-color: #dcebea;
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.about-section h2 {
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* Kleding toevoegen */
+.add-section {
+    text-align: center;
+    padding: 55px 20px;
+    color: white;
+}
+
+.add-section h2 {
+    margin-bottom: 15px;
+}
+
+.add-section p {
+    margin-bottom: 25px;
+}
+
+
+/* Footer */
+footer {
+    background-color: #f4f2f4;
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* Mobiele weergave */
+@media (max-width: 650px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .product-card {
+        min-width: 155px;
+        width: 155px;
+    }
+
+    .arrow {
+        width: 32px;
+        min-width: 32px;
+        height: 32px;
+        font-size: 20px;
+    }
+}
