@@ -1,27 +1,31 @@
-
 <?php
 
 session_start();
 
-require_once '/database/connection.php';
+require_once __DIR__ . '/database/connect.php';
 
 // Support connection files that expose the PDO instance as $pdo.
 $conn = $conn ?? $pdo ?? null;
 
 $error = "";
+$email = "";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
-    $email = trim($_POST["email"] ?? "");
+    $email = strtolower(trim($_POST["email"] ?? ""));
     $wachtwoord = $_POST["wachtwoord"] ?? "";
 
     if (empty($email) || empty($wachtwoord)) {
         $error = "Vul je e-mailadres en wachtwoord in.";
+    } elseif (!($conn instanceof PDO)) {
+        $error = "Databaseverbinding niet beschikbaar.";
     } else {
 
         try {
-            // Zoek de gebruiker op via het e-mailadres
-            $sql = "SELECT * FROM gebruiker WHERE email = :email";
+            $sql = "SELECT gebruiker_id, naam, email, wachtwoord
+                    FROM gebruiker
+                    WHERE email = :email
+                    LIMIT 1";
 
             $stmt = $conn->prepare($sql);
             $stmt->execute([
@@ -30,16 +34,13 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
             $gebruiker = $stmt->fetch(PDO::FETCH_ASSOC);
 
-            // Controleer of de gebruiker bestaat en het wachtwoord klopt
             if ($gebruiker && password_verify($wachtwoord, $gebruiker["wachtwoord"])) {
 
-                // Sla gebruikersgegevens op in de sessie
                 session_regenerate_id(true);
 
                 $_SESSION["gebruiker_id"] = $gebruiker["gebruiker_id"];
                 $_SESSION["naam"] = $gebruiker["naam"];
 
-                // Ga naar de homepage
                 header("Location: index.php");
                 exit;
 
@@ -109,7 +110,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                         id="email"
                         name="email"
                         placeholder="naam@example.com"
-                        value="<?= htmlspecialchars($_POST["email"] ?? "") ?>"
+                        value="<?= htmlspecialchars($email) ?>"
                         required
                     >
                 </div>
