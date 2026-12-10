@@ -1,0 +1,208 @@
+
+/* Algemene instellingen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #929292;
+    color: #536f6c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Navigatie */
+.navbar {
+    height: 85px;
+    background-color: #f4f2f4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    font-style: italic;
+    color: #708c89;
+    text-decoration: none;
+}
+
+.back-link {
+    color: #708c89;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #435f5b;
+}
+
+
+/* Login gedeelte */
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-box {
+    background-color: #f4f2f4;
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Titel */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #536f6c;
+}
+
+.login-header p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Formulier */
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #789c97;
+}
+
+
+/* Wachtwoordveld */
+.password-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.password-container input {
+    padding-right: 75px;
+}
+
+.show-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #789c97;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* Inlogknop */
+.login-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #789c97;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #597b76;
+}
+
+
+/* Foutmelding */
+.error-message {
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+
+/* Registreren */
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+.register-link a {
+    color: #789c97;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* Footer */
+footer {
+    background-color: #f4f2f4;
+    text-align: center;
+    padding: 22px;
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* Mobiele weergave */
+@media (max-width: 500px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .login-box {
+        padding: 25px;
+    }
+
+    .login-header h1 {
+        font-size: 24px;
+    }
+}
