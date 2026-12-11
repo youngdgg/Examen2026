@@ -71,9 +71,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
      <body>
 
     <header class="navbar">
-    <a href="../Homepage/homepage.html" class="logo">Switch</a>
+    <a href="../Homepage/homepage.php" class="logo">Switch</a>
 
-    <a href="../Homepage/homepage.html" class="back-link">
+    <a href="../Homepage/homepage.php" class="back-link">
         ← Terug naar homepage
     </a>
     </header>
