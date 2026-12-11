@@ -73,7 +73,7 @@ $accountTekst = $ingelogdeNaam ?: "Inloggen";
                     <p>Bekijk wat andere gebruikers aanbieden.</p>
                 </div>
 
-                <a href="#plaatsen" class="add-button">+ Kleding toevoegen</a>
+                <a href="../kleding/plaatsen.php" class="add-button">+ Kleding toevoegen</a>
             </div>
 
             <?php if (!empty($dbError)): ?>
@@ -100,7 +100,7 @@ $accountTekst = $ingelogdeNaam ?: "Inloggen";
                                 </p>
                                 <div class="card-footer">
                                     <span class="condition"><?= htmlspecialchars($item["staat"] ?? "Goede staat") ?></span>
-                                    <a href="kledingstuk.php?id=<?= (int)($item["kleding_id"] ?? 0) ?>" class="view-button">Bekijken</a>
+                                    <a href="../kleding/kledingstuk.php?id=<?= (int)($item["kleding_id"] ?? 0) ?>" class="view-button">Bekijken</a>
                                 </div>
                             </article>
                         <?php endforeach; ?>
@@ -128,7 +128,7 @@ $accountTekst = $ingelogdeNaam ?: "Inloggen";
                                     </p>
                                     <div class="card-footer">
                                         <span class="condition"><?= htmlspecialchars($item["staat"] ?? "Goede staat") ?></span>
-                                        <a href="kledingstuk.php?id=<?= (int)($item["kleding_id"] ?? 0) ?>" class="view-button">Bekijken</a>
+                                        <a href="../kleding/kledingstuk.php?id=<?= (int)($item["kleding_id"] ?? 0) ?>" class="view-button">Bekijken</a>
                                     </div>
                                 </article>
                             <?php endforeach; ?>
@@ -156,7 +156,7 @@ $accountTekst = $ingelogdeNaam ?: "Inloggen";
                 Geef jouw kleding een tweede leven en deel jouw aanbod
                 met andere gebruikers.
             </p>
-            <a href="#" class="hero-button">Plaats een kledingstuk</a>
+            <a href="../kleding/plaatsen.php" class="hero-button">Plaats een kledingstuk</a>
         </section>
     </main>
 
