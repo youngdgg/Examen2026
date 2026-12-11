@@ -2,7 +2,7 @@
 
 session_start();
 
-require_once __DIR__ . '/Database/connect.php';
+require_once __DIR__ . '/../Database/connect.php';
 
 // Support connection files that expose the PDO instance as $pdo.
 $conn = $conn ?? $pdo ?? null;
@@ -65,17 +65,17 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     <title>Inloggen - Switch</title>
 
-    <link rel="stylesheet" href="css/login.css">
-</head>
+    <link rel="stylesheet" href="login.css">
+    </head>
 
-<body>
+     <body>
 
     <header class="navbar">
-        <a href="index.php" class="logo">Switch</a>
+    <a href="../Homepage/homepage.html" class="logo">Switch</a>
 
-        <a href="index.php" class="back-link">
-            ← Terug naar homepage
-        </a>
+    <a href="../Homepage/homepage.html" class="back-link">
+        ← Terug naar homepage
+    </a>
     </header>
 
 
